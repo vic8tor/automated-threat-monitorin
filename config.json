@@ -1,0 +1,19 @@
+{
+    "logs_path": "suricata_logs.json",
+    "event_threshold": 5,
+    "risk_weights": {
+        "frequency": 40,
+        "virustotal": 60
+    },
+    "risk_thresholds": {
+        "medium": 20,
+        "high": 40,
+        "critical": 70
+    },
+    "request_timeout": 10,
+    "api_delay_seconds": 0.0,
+    "report_format": "json",
+    "report_dir": "reports",
+    "graph_dir": "graphs",
+    "log_path": "atms.log"
+}

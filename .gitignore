@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+atms.log
+reports/*
+!reports/.gitkeep
+graphs/*
+!graphs/.gitkeep
